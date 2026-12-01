@@ -1,3 +1,61 @@
 # Godot 4+ specific ignores
 .godot/
 /android/
+
+# ---------- OS junk ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+.directory
+.Trash-*
+
+# ---------- Editors / IDEs ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# ---------- Secrets / local config ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.json
+credentials.json
+*.local
+
+# ---------- Dependencies ----------
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# ---------- Build output ----------
+build/
+dist/
+out/
+bin/
+obj/
+target/
+
+# ---------- Logs / temp / cache ----------
+*.log
+logs/
+*.tmp
+*.temp
+tmp/
+.cache/
+coverage/
+.nyc_output/
