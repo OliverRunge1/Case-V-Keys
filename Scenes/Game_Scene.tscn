@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cgogfrmwwubvj"]
+
+[ext_resource type="PackedScene" uid="uid://ds1t3fm4ss1et" path="res://Prefabs/Case.tscn" id="1_3p3fk"]
+
+[node name="Root Node" type="Node" unique_id=318442257]
+
+[node name="Case" parent="." unique_id=690776408 instance=ExtResource("1_3p3fk")]
+position = Vector2(587, 351)

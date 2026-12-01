@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://ds1t3fm4ss1et"]
+
+[ext_resource type="Script" uid="uid://ddamerhyy803d" path="res://Prefabs/case.gd" id="1_wow4d"]
+[ext_resource type="Texture2D" uid="uid://itte21f8g06y" path="res://Assets/Place-Holder-Player.png" id="2_ngicr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5gso3"]
+size = Vector2(32, 32)
+
+[node name="Case" type="CharacterBody2D" unique_id=690776408]
+script = ExtResource("1_wow4d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=284313423]
+texture_filter = 1
+texture = ExtResource("2_ngicr")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1748069752]
+shape = SubResource("RectangleShape2D_5gso3")
