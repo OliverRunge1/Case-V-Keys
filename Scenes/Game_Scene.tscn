@@ -6,3 +6,8 @@
 
 [node name="Case" parent="." unique_id=690776408 instance=ExtResource("1_3p3fk")]
 position = Vector2(587, 351)
+
+[node name="Camera2D" type="Camera2D" parent="Case" unique_id=92276601]
+scale = Vector2(0.9903161, 0.99542165)
+position_smoothing_enabled = true
+position_smoothing_speed = 7.5
