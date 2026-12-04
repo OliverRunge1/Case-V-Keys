@@ -1,7 +1,29 @@
 [gd_scene format=3 uid="uid://ds1t3fm4ss1et"]
 
 [ext_resource type="Script" uid="uid://ddamerhyy803d" path="res://Prefabs/case.gd" id="1_wow4d"]
-[ext_resource type="Texture2D" uid="uid://itte21f8g06y" path="res://Assets/Place-Holder-Player.png" id="2_ngicr"]
+[ext_resource type="Texture2D" uid="uid://b572qqb3mbgjo" path="res://Assets/Case-Sprite-Sheet.png" id="2_wow4d"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngicr"]
+atlas = ExtResource("2_wow4d")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7bcpp"]
+atlas = ExtResource("2_wow4d")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_5gso3"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ngicr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7bcpp")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 1.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5gso3"]
 size = Vector2(32, 32)
@@ -9,9 +31,12 @@ size = Vector2(32, 32)
 [node name="Case" type="CharacterBody2D" unique_id=690776408]
 script = ExtResource("1_wow4d")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=284313423]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1823148866]
 texture_filter = 1
-texture = ExtResource("2_ngicr")
+sprite_frames = SubResource("SpriteFrames_5gso3")
+animation = &"Idle"
+autoplay = "Idle"
+frame_progress = 0.99508077
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1748069752]
 shape = SubResource("RectangleShape2D_5gso3")
