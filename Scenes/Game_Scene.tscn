@@ -1,11 +1,70 @@
-[gd_scene format=3 uid="uid://cgogfrmwwubvj"]
+[gd_scene format=4 uid="uid://cgogfrmwwubvj"]
 
 [ext_resource type="PackedScene" uid="uid://ds1t3fm4ss1et" path="res://Prefabs/Case.tscn" id="1_3p3fk"]
+[ext_resource type="Texture2D" uid="uid://p85lkyy6yvy" path="res://Assets/Environment-Sheet.png" id="1_oq4ov"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dswpd"]
+texture = ExtResource("1_oq4ov")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+5:1/0 = 0
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+3:2/0 = 0
+4:2/0 = 0
+5:2/0 = 0
+0:3/0 = 0
+1:3/0 = 0
+2:3/0 = 0
+3:3/0 = 0
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:3/0 = 0
+4:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:3/0 = 0
+5:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+3:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:4/0 = 0
+4:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:4/0 = 0
+5:4/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+3:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+4:5/0 = 0
+4:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+5:5/0 = 0
+5:5/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+
+[sub_resource type="TileSet" id="TileSet_qjv5h"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_dswpd")
 
 [node name="Root Node" type="Node" unique_id=318442257]
 
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1269454410]
+texture_filter = 1
+tile_map_data = PackedByteArray("AAAAAP//AAABAAEAAAACAP//AAABAAEAAAD+////AAABAAEAAAD+//3/AAAAAAAAAAACAP3/AAACAAAAAAAAAP3/AAABAAEAAAAAAAEAAAABAAEAAAACAAEAAAACAAIAAAD+/wEAAAAAAAIAAAD+/wMAAAAFAAMAAAACAAMAAAADAAMAAAAAAAMAAAABAAEAAAAEAP//AAABAAEAAAD8////AAABAAEAAAAAAPv/AAABAAEAAAAEAAEAAAADAAMAAAAEAAMAAAAEAAQAAAD8/wMAAAAEAAQAAAD8/wEAAAAFAAMAAAD8//3/AAAFAAUAAAD+//v/AAAFAAUAAAACAPv/AAADAAUAAAAEAP3/AAADAAUAAAAEAPv/AAAEAAQAAAD8//v/AAAEAAQAAAA=")
+tile_set = SubResource("TileSet_qjv5h")
+
 [node name="Case" parent="." unique_id=690776408 instance=ExtResource("1_3p3fk")]
-position = Vector2(587, 351)
+position = Vector2(8, -8)
 
 [node name="Camera2D" type="Camera2D" parent="Case" unique_id=92276601]
 scale = Vector2(0.9903161, 0.99542165)
