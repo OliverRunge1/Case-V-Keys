@@ -1,6 +1,5 @@
 extends CharacterBody2D
 
-
 const X_SPEED = 300.0
 const  Y_SPEED = 300.0
 const R_SPEED = 0.1
